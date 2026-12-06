@@ -42,7 +42,7 @@ FantasyMax sits alongside Yahoo and ESPN to give your league what those platform
 
 ```bash
 # Clone
-git clone https://github.com/matthewod11-stack/FantasyMax.git
+git clone https://github.com/matthewod11-stack/sports-fantasy-max.git
 cd FantasyMax
 
 # Install dependencies

@@ -1015,7 +1015,7 @@ src/lib/utils/avatar-map.ts
 | Environment | URL |
 |-------------|-----|
 | **Production** | https://fantasymax.vercel.app |
-| **GitHub** | https://github.com/matthewod11-stack/FantasyMax |
+| **GitHub** | https://github.com/matthewod11-stack/sports-fantasy-max |
 | **Supabase** | https://ykgtcxdgeiwaiqaizdqc.supabase.co |
 
 ### Key Files
